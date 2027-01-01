@@ -1,35 +1,50 @@
-# Data Science Internship – SkillMe
 
-Welcome to my Data Science Internship repository!
+# FinanceForecaster
+## Algorithmic Market & Crypto Trend Engine
 
-I am a BCA student passionate about Data Science, Python, and Data Analytics.
+### Project Overview
+FinanceForecaster is a stock market analysis and forecasting dashboard developed using Python and Streamlit.
 
-## About This Internship
-- **Organization:** SkillMe
-- **Domain:** Data Science
-- **Duration:** 4 Weeks
-- **Focus:** Python, Data Analysis, Data Visualization, and Practical Projects
+It analyzes historical stock data for AAPL, MSFT and TSLA.
 
-## Weekly Progress
+### Features
+- Interactive stock selection.
+- Closing price visualization.
+- 20-day and 50-day moving averages.
+- Bullish and bearish trading signal analysis.
+- Next-day stock price prediction.
+- Comparison with naive baseline prediction.
+- Model performance evaluation using MAE and RMSE.
+- Date range selection.
 
-| Week | Work | Status |
-|---|---|---|
-| Week 1 | Python and Data Collection | In Progress |
-| Week 2 | Data Cleaning and Analysis | Upcoming |
-| Week 3 | Data Visualization and Insights | Upcoming |
-| Week 4 | Final Project and Documentation | Upcoming |
-
-## Tools & Technologies
+### Technologies Used
 - Python
-- Jupyter Notebook
 - Pandas
 - NumPy
 - Matplotlib
-- Git & GitHub
+- Scikit-learn
+- Streamlit
+- Joblib
 
-## Goal
-To gain practical experience in Data Science by completing weekly tasks and projects.
+### Forecasting Approach
+Linear Regression is used to predict the next day's closing price.
 
----
+The model uses:
+- 20-day moving average
+- 50-day moving average
+- Daily return
+- Previous day's return (lag_1)
 
-*This repository documents my learning journey and progress throughout the internship.*
+### Project Structure
+- app.py – Streamlit dashboard
+- data/ – Stock feature datasets
+- models/ – Trained Linear Regression models
+
+### Limitations
+- Analysis is limited to three stocks.
+- Predictions are based on historical data.
+- Market movements cannot be predicted accurately.
+- Predictions are for educational purposes only and are not financial advice.
+
+### Disclaimer
+This project is developed for educational purposes only.
