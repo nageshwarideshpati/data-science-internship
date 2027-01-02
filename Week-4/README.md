@@ -1,6 +1,5 @@
-
 # FinanceForecaster
-## Algorithmic Market & Crypto Trend Engine
+## Stock Market Analysis & Forecasting Dashboard
 
 ### Project Overview
 FinanceForecaster is a stock market analysis and forecasting dashboard developed using Python and Streamlit.
@@ -36,9 +35,10 @@ The model uses:
 - Previous day's return (lag_1)
 
 ### Project Structure
-- app.py – Streamlit dashboard
-- data/ – Stock feature datasets
-- models/ – Trained Linear Regression models
+- `app.py` – Streamlit dashboard
+- `data/` – Stock feature datasets
+- `models/` – Trained Linear Regression models
+- `requirements.txt` – Required Python libraries
 
 ### Limitations
 - Analysis is limited to three stocks.
