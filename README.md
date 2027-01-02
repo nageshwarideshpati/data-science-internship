@@ -1,6 +1,6 @@
 
 # FinanceForecaster
-## Algorithmic Market & Crypto Trend Engine
+## Stock Market Analysis & Forecasting Dashboard
 
 ### Project Overview
 FinanceForecaster is a stock market analysis and forecasting dashboard developed using Python and Streamlit.
