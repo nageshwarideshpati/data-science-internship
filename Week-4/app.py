@@ -101,14 +101,18 @@ plt.close(fig)
 # Trading signals
 st.header("Trading Signal Analysis")
 
-signals = df["signal"].astype(str).str.strip().str.lower()
+signals = pd.to_numeric(df["signal"], errors="coerce")
 
-bullish_count = int((signals == "bullish").sum())
-bearish_count = int((signals == "bearish").sum())
+bullish_count = int((signals == 1).sum())
+bearish_count = int((signals == -1).sum())
 
-latest_signal = signals.iloc[-1].capitalize()
+latest_value = signals.iloc[-1]
 
-if latest_signal not in ["Bullish", "Bearish"]:
+if latest_value == 1:
+    latest_signal = "Bullish"
+elif latest_value == -1:
+    latest_signal = "Bearish"
+else:
     latest_signal = "None"
 
 col1, col2, col3 = st.columns(3)
