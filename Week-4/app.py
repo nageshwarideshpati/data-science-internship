@@ -19,7 +19,7 @@ TICKERS = ["AAPL", "MSFT", "TSLA"]
 FEATURES = ["ma_20", "ma_50", "return_1d", "lag_1"]
 
 st.title("FinanceForecaster")
-st.subheader("Algorithmic Market & Crypto Trend Engine")
+st.subheader("Stock Market Analysis & Forecasting Dashboard")
 
 st.warning(
     "Educational purposes only. "
